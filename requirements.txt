@@ -1,0 +1,29 @@
+# ── Week 1-2: Core Python + LLM calls ─────────────────────────────────
+anthropic>=0.25.0          # Claude API SDK
+python-dotenv>=1.0.0       # loads .env files into environment variables
+pydantic>=2.0.0            # data validation — used everywhere
+pydantic-settings>=2.0.0   # loads settings from environment variables
+
+# ── Week 3: FastAPI ────────────────────────────────────────────────────
+fastapi>=0.110.0            # web framework for building AI APIs
+uvicorn[standard]>=0.27.0   # server that runs FastAPI
+httpx>=0.27.0               # async HTTP client (also used in tests)
+python-multipart>=0.0.9     # enables file uploads in FastAPI routes
+
+# ── Week 4-10: RAG + embeddings + vector store ─────────────────────────
+chromadb>=0.4.0             # local vector store — runs on your machine, no API key needed
+sentence-transformers>=2.7.0  # converts text into embeddings (vectors)
+numpy>=1.26.0               # maths for vector operations
+pypdf>=4.0.0                # parse PDF documents for ingestion
+python-docx>=1.1.0          # parse Word documents for ingestion
+aiofiles>=23.0.0            # async file reading
+
+# ── Week 8: AWS deployment ─────────────────────────────────────────────
+boto3>=1.34.0               # AWS Python SDK
+
+# ── Week 9: Observability ──────────────────────────────────────────────
+structlog>=24.0.0           # structured logging (better than print() for production)
+
+# ── Testing (all weeks) ────────────────────────────────────────────────
+pytest>=8.0.0
+pytest-asyncio>=0.23.0     # lets pytest test async functions
